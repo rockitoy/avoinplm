@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 Use-time ("floating") PLM revisions in manufacturing, on top of OmniaGit odooplm
 (not modified). Works on its own with fixed BoM lines. With the configurator modules of

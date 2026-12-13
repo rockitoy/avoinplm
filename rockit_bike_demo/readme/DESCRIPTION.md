@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 **All data in this module is fictional demo data.** It is the data of the fictional
 bicycle workshop *Pyöräpaja Demo Oy* shown at <https://plm.rockit.fi> (the company name and

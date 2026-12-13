@@ -1,7 +1,7 @@
 # AvoinPLM – open PLM extensions for Odoo 20 Community
 
-> **Status: Beta** – tested in a demo environment, not yet in customer production.
-> **Tila: Beta** – testattu demoympäristössä, ei vielä asiakastuotannossa.
+> The modules are open source and under active development.
+> Moduulit ovat avointa lähdekoodia ja aktiivisessa kehityksessä.
 
 AvoinPLM ("open PLM") is a set of Odoo 20 Community Edition modules by
 [RockIT Oy](https://rockit.fi) that build on [OmniaGit odooplm](https://github.com/OmniaGit/odooplm)
@@ -96,8 +96,7 @@ AGPL-3.0, and its modules declare `AGPL-3` or `LGPL-3` in their manifests (for e
 
 ## Status and support
 
-Beta. The modules have automated tests and run in the plm.rockit.fi demo, but have not yet
-been used in a customer's production. Test them in a copy of your database first.
+The modules are open source and under active development.
 
 Issues and pull requests are welcome. Commercial implementation and support:
 RockIT Oy, Tampere, Finland – <https://rockit.fi>, mikko.salmela@rockit.fi.
@@ -106,7 +105,7 @@ RockIT Oy, Tampere, Finland – <https://rockit.fi>, mikko.salmela@rockit.fi.
 
 ## Suomeksi
 
-> **Beta – testattu demoympäristössä, ei vielä asiakastuotannossa.**
+> Moduulit ovat avointa lähdekoodia ja aktiivisessa kehityksessä.
 
 AvoinPLM on [RockIT Oy:n](https://rockit.fi) avoimen lähdekoodin laajennussarja Odoo 20
 Community -versioon. Se rakentuu OmniaGitin [odooplm](https://github.com/OmniaGit/odooplm)-moduulien

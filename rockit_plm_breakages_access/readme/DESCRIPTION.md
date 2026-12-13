@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 odooplm *plm_breakages* computes the breakage counters of BoMs, BoM lines, manufacturing
 orders and products as the current user. A user without PLM rights (for example a
