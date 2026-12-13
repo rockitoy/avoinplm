@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 Glue module between AvoinPLM (*rockit_plm_floating_revision*) and the configurator
 modules of [odoo-konfiguraattori](https://github.com/rockitoy/odoo-konfiguraattori)

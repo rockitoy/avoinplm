@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 Engineering change orders on top of OmniaGit odooplm *activity_validation* (not modified):
 
